@@ -32,6 +32,7 @@ This project is based on the paper "Multi-Objective Molecule Generation using In
 1. Fine-tune: `python train.py --init_model ckpt/chembl-h400beta0.3/model.20 --save_dir ckpt/lnp_new/ --epoch 40 --proteomap data/lnp/lnp_converted.txt --prop target_efficiency`
 2. Generate: `python generate.py --model ckpt/lnp_new/model_best.pt --num_decode 100`
    (If model_best.pt contains proteomaps, --proteomap can be omitted)
+3. Expected output of Demo can be found in ckpt/lipid_new/
 
 ## Controlling Molecule Generation Quantity
 - `--num_decode`: Number of decoding attempts per proteomap (default 100). Total molecules = number of proteomaps * num_decode.
