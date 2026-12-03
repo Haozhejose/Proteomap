@@ -1,11 +1,14 @@
-# Multi-Objective Molecule Generation for LNP with Protein Corona Features
+# ProteoMAP-gen: Molecular generation and corona-informed lipid prioritization
 
-This project is based on the paper "Multi-Objective Molecule Generation using Interpretable Substructures" (Wengong Jin et al., ICML 2020), modified for LNP (Lipid Nanoparticles) molecule generation with reinforcement learning.
+ProteoMAP-gen is a molecular generation and prioritization framework adapted from the graph-based variational autoencoder (VAE) introduced in Multi-Objective Molecule Generation using Interpretable Substructures (Wengong Jin et al., ICML 2020). The framework integrates iterative VAE fine-tuning with protein corona-informed checkpoint evaluation and candidate prioritization to facilitate the discovery of ionizable lipids for LNP-mediated delivery.
 
 ## Key characteristics
-- Added target efficiency prediction.
-- Integrated protein corona features using Mordred descriptors and similarity matching.
-- Fine-tuned on LNP dataset (3204 molecules) starting from ChemBL pre-trained model.
+
+- Iterative fine-tuning of a ChEMBL-pretrained graph-based VAE using 3,204 LNP-derived structural inputs.
+- Protein corona-informed targeting prediction integrating Mordred molecular descriptors and similarity-transferred protein corona features.
+- Evaluation of model checkpoints based on predicted targeting scores of generated molecular populations.
+- Stochastic molecular generation using the selected model checkpoint.
+- Prioritization of generated lipid candidates using a fixed protein corona-informed targeting predictor.
 
 ## Environment Setup
 1. Install Miniconda or Anaconda if not already installed.
@@ -19,7 +22,7 @@ This project is based on the paper "Multi-Objective Molecule Generation using In
    ```
 
 ## Files
-- `train.py`: RL fine-tuning script.
+- `train.py`: 	Iterative VAE fine-tuning and corona-informed checkpoint evaluation.
 - `generate.py`: Generate molecules from proteomaps using trained model.
 - `fuseprop/`: Core model components (GNN, dataset, etc.).
 - `scripts/`: Evaluation and utility scripts.
