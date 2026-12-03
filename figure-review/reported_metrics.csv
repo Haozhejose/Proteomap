@@ -1,0 +1,52 @@
+panel,dataset,comparison,metric,displayed_value
+3b,D1-D12,MD vs MD+PC,p_value,0.0003
+3c,D1-D12,MD vs MD+PC,p_value,0.0010
+3e,D1,MRC2 vs relative mTP,p_value,2.757e-04
+3e,D2,MRC2 vs relative mTP,p_value,5.917e-04
+4d,Liver,Mor+PC/LR,pearson_r,0.768
+4d,Liver,Mor+PC/LR,p_value,1.352e-23
+4e,D1,Mor+PC/LR,pearson_r_squared,0.419
+4e,D1,Mor+PC/LR,p_value,3.5e-05
+4f,D1,Mor+PC,pearson_r,0.648
+4f,D1,Mor,pearson_r,-0.243
+4f,D1,RD+PC,pearson_r,-0.199
+4f,D1,RD+Mor+PC,pearson_r,-0.195
+4f,D2,Mor+PC,pearson_r,0.750
+4f,D2,Mor,pearson_r,0.539
+4f,D2,RD+PC,pearson_r,0.145
+4f,D2,RD+Mor+PC,pearson_r,0.166
+4f,D3,Mor+PC,pearson_r,0.787
+4f,D3,Mor,pearson_r,0.761
+4f,D3,RD+PC,pearson_r,0.539
+4f,D3,RD+Mor+PC,pearson_r,0.539
+4f,D4,Mor+PC,pearson_r,0.615
+4f,D4,Mor,pearson_r,0.601
+4f,D4,RD+PC,pearson_r,-0.587
+4f,D4,RD+Mor+PC,pearson_r,-0.456
+4i,D1,Mor+PC/LR,pearson_r_squared,0.621
+4i,D1,Mor+PC/LR,p_value,3.7e-05
+4j,D1,Mor+PC/LR,pearson_r,0.788
+4j,D1,Mor/LR,pearson_r,-0.642
+4j,D2,Mor+PC/LR,pearson_r,0.534
+4j,D2,Mor/LR,pearson_r,-0.284
+4j,D3,Mor+PC/LR,auroc,0.833
+4j,D3,Mor/LR,auroc,0.807
+4m,Lung,Mor+PC/LR,pearson_r,0.544
+4m,Lung,Mor+PC/LR,p_value,3.192e-10
+4n,D1,Mor+PC/LR,pearson_r_squared,0.871
+4n,D1,Mor+PC/LR,p_value,2.4e-04
+4o,D1,Mor+PC/LR,pearson_r,0.933
+4o,D1,Mor/LR,pearson_r,0.233
+4o,D1,PC/LR,pearson_r,-0.639
+4o,D1,RD+PC/LR,pearson_r,-0.933
+4o,D1,RD+Mor+PC/LR,pearson_r,-0.933
+4o,D2,Mor+PC/LR,pearson_r,0.707
+4o,D2,Mor/LR,pearson_r,0.406
+4o,D2,PC/LR,pearson_r,0.173
+4o,D2,RD+PC/LR,pearson_r,-0.409
+4o,D2,RD+Mor+PC/LR,pearson_r,-0.409
+4o,D3,Mor+PC/LR,auroc,0.844
+4o,D3,Mor/LR,auroc,0.367
+4o,D3,PC/LR,auroc,0.794
+4o,D3,RD+PC/LR,auroc,0.289
+4o,D3,RD+Mor+PC/LR,auroc,0.289

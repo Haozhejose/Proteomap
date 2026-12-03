@@ -2,6 +2,14 @@
 
 ProteoMAP-gen is a molecular generation and prioritization framework adapted from the graph-based variational autoencoder (VAE) introduced in Multi-Objective Molecule Generation using Interpretable Substructures (Wengong Jin et al., ICML 2020). The framework integrates iterative VAE fine-tuning with protein corona-informed checkpoint evaluation and candidate prioritization to facilitate the discovery of ionizable lipids for LNP-mediated delivery.
 
+## Figures 3–4 review materials
+
+Figure 3 covers mRNA transfection potency and MRC2. Figure 4 covers in vivo liver, spleen, and lung targeting. The review script recalculates correlations and redraws selected panels from fixed observations and archived scores.
+
+- [Panel index and reproduction guide](figure-review/README.md) describes the materials available for each panel and the remaining source-data gaps.
+- [Reproduction script](figure-review/reproduce.py) regenerates the supported figures and statistics. [Setup and run commands](figure-review/README.md#recalculate-and-redraw)
+- Source tables cover [plot points](figure-review/plot_points.csv), [model benchmarks](figure-review/model_benchmarks.csv), [reported metrics](figure-review/reported_metrics.csv), and [MRC2 network edges](figure-review/mrc2_edges.csv).
+
 ## Key characteristics
 
 - Iterative fine-tuning of a ChEMBL-pretrained graph-based VAE using 3,204 LNP-derived structural inputs.
