@@ -1,0 +1,12 @@
+# Python 3.11.7; versions from the reported local analysis environment.
+numpy==1.24.3
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.6.1
+matplotlib==3.8.0
+seaborn==0.12.2
+# Confirm the original installed versions of the following packages.
+statsmodels
+plotly
+notebook==7.0.8
+ipykernel==6.28.0

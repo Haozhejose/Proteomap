@@ -1,0 +1,11 @@
+numpy==1.24.3
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.6.1
+matplotlib==3.8.0
+seaborn==0.12.2
+umap-learn==0.5.7
+dcor==0.6
+numba==0.59.0
+notebook==7.0.8
+ipykernel==6.28.0
